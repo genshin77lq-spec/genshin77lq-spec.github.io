@@ -1,0 +1,1 @@
+# genshin77lq-spec.github.io
